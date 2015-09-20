@@ -2,7 +2,8 @@ Welcome to the SpriteKitCode20150920 wiki!
 
 
 【Markdown 编辑阅读器】
-【目录布局——练习】
+
+##【目录布局——练习】
 
 ###1.外链接
 [目录布局](https://www.zybuluo.com/mdeditor#178306)
